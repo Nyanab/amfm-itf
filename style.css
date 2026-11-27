@@ -16,13 +16,49 @@ body {
     border: 24px solid #1e1b4b;   /* bingkai biru tua di kiri, kanan, atas, bawah */
 }
 
+#konten {
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.credit{
+    text-align: center;
+}
+
+.mode {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.mode button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    font-family: 'Merriweather';
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.mode button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.mode button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
 .navbar {
     display: flex;
     justify-content: space-between; /* img to the left, #HSC to the right */
     align-items: center;
     padding: 10px 24px;
     background-color: white;
-    ;
 }
 
 .navy{
@@ -119,4 +155,5 @@ body {
     background-color: white;
     font-family: 'Merriweather';
     font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
