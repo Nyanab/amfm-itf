@@ -1,11 +1,122 @@
-.h-1{
-
+html {
+    background: linear-gradient(160deg, #1e1b4b 0%, #3b1f7a 100%);
+    min-height: 100%;
 }
 
-.h-2{
-
+body {
+    background-image: url("c.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+    border: 24px solid #1e1b4b;   /* bingkai biru tua di kiri, kanan, atas, bawah */
 }
 
-.h-3{
-    
+.navbar {
+    display: flex;
+    justify-content: space-between; /* img to the left, #HSC to the right */
+    align-items: center;
+    padding: 10px 24px;
+    background-color: white;
+    ;
+}
+
+.navy{
+    color:black;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: #D1EDFE;
+    text-decoration-thickness: 4px;
+}
+
+#author {
+    height: 40px;
+}
+
+#HSC {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-decoration: none;
+}
+
+#title {
+    text-align: center;
+}
+
+#intro {
+    text-align: center;
+}
+
+.judul{
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 32px;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.subjudul{
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+.isi{
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    margin:0%;
+}
+
+.contacts{
+    border: 16px;
+    border-radius: 15%;
+    border-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contacts-grid {
+    display: grid;
+    gap: 16px 24px;                        /* row gap, column gap */
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.contacts-pic {
+    width: 32px;
+    height: 32px;
+}
+
+.skills{
+    text-align: center;
+}
+
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.skill-card {
+    padding: 12px 24px;
+    border-radius: 12px;
+    background-color: white;
+    font-family: 'Merriweather';
+    font-size: 16px;
 }
